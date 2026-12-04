@@ -23,6 +23,7 @@ so changes made through the API are visible in the GUI and the other way round.
 | `CustomerRepository.java` | Spring Data JPA repository (database access, name filtering) |
 | `CustomerRestController.java` | REST endpoints under `/api/customers` |
 | `InfoController.java` | `GET /api/info` |
+| `CustomerStatisticsController.java` | `GET /api/customers/statistics` (added by my partner via Pull Request) |
 | `ApiExceptionHandler.java` | Converts errors into JSON with the correct HTTP status |
 | `MainView.java`, `CustomerEditor.java` | Vaadin GUI |
 | `CrudWithVaadinApplication.java` | Application entry point, loads sample data |
@@ -129,9 +130,9 @@ All screenshots are in the [`doc`](doc) directory.
 | [`09-error-400-bad-request.jpg`](doc/09-error-400-bad-request.jpg) | `POST` with invalid data → 400 Bad Request |
 | [`10-api-info.jpg`](doc/10-api-info.jpg) | `GET /api/info` → 200 |
 | [`11-gui-shows-same-data.jpg`](doc/11-gui-shows-same-data.jpg) | Vaadin GUI showing the changes made through the REST API |
-| `12-statistics.jpg` | `GET /api/customers/statistics` (added after the partner's Pull Request is merged) |
+| [`12-statistics.jpg`](doc/12-statistics.jpg) | `GET /api/customers/statistics` → 200 (partner contribution) |
 
 ## Team collaboration (Pull Requests)
 
-- Pull Request from my partner in my repository (`GET /api/customers/statistics`): _link will be added after merge_
-- My Pull Request in my partner's repository: _link will be added after merge_
+- Pull Request from my partner Murat (79865) in my repository (`GET /api/customers/statistics`): https://github.com/ozanzaloglu096/First-Java-CRUD-REST/pull/1
+- My Pull Request in my partner's repository (murat79865/First-Java-CRUD-REST): https://github.com/murat79865/First-Java-CRUD-REST/pull/1
